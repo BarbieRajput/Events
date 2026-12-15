@@ -2249,5 +2249,32 @@
       "status": "open"
     },
     "lastUpdated": "2026-09-16"
+  },
+  {
+    "id": "open-source-con-india-2026",
+    "name": "Open Source Con India",
+    "description": "An open source conference in Kolkata, India.",
+    "placeholderDescription": true,
+    "type": "conference",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-05",
+    "location": {
+      "city": "Kolkata",
+      "country": "India",
+      "lat": 22.5726,
+      "lng": 88.3639
+    },
+    "online": false,
+    "hybrid": false,
+    "officialWebsite": null,
+    "registrationLink": null,
+    "organizer": null,
+    "tags": [
+      "open-source"
+    ],
+    "cfp": {
+      "status": "tba"
+    },
+    "lastUpdated": "2026-12-15"
   }
 ]
