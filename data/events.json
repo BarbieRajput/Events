@@ -2276,5 +2276,32 @@
       "status": "tba"
     },
     "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "fosdem-2027",
+    "name": "FOSDEM 2027",
+    "description": "A free, non-commercial conference for developers of free and open source software.",
+    "placeholderDescription": false,
+    "type": "conference",
+    "startDate": "2027-01-30",
+    "endDate": "2027-01-31",
+    "location": {
+      "city": "Brussels",
+      "country": "Belgium",
+      "lat": 50.812375,
+      "lng": 4.380734
+    },
+    "online": false,
+    "hybrid": false,
+    "officialWebsite": "https://fosdem.org/2027/",
+    "registrationLink": null,
+    "organizer": null,
+    "tags": [
+      "open-source"
+    ],
+    "cfp": {
+      "status": "closed"
+    },
+    "lastUpdated": "2026-12-15"
   }
 ]
