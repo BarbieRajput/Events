@@ -2276,5 +2276,34 @@
       "status": "tba"
     },
     "lastUpdated": "2026-12-15"
+  },
+
+  {
+    "id": "indiafoss-2026",
+    "name": "IndiaFOSS 2026",
+    "description": "IndiaFOSS is an annual festival celebrating Free and Open Source Software and digital commons, organized by the FOSS United community.",
+    "placeholderDescription": false,
+    "type": "conference",
+    "startDate": "2026-09-26",
+    "endDate": "2026-09-27",
+    "location": {
+      "city": "Bengaluru",
+      "country": "India",
+      "lat": 12.9716,
+      "lng": 77.5946
+    },
+    "online": false,
+    "hybrid": false,
+    "officialWebsite": "https://www.fossunited.org/indiafoss/2026",
+    "registrationLink": null,
+    "organizer": "FOSS United",
+    "tags": [
+      "open-source",
+      "foss"
+    ],
+    "cfp": {
+      "status": "closed"
+    },
+    "lastUpdated": "2026-12-15"
   }
 ]
