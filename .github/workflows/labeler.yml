@@ -1,7 +1,10 @@
 name: "Pull Request Labeler"
 
 on:
-  pull_request:
+  # Use pull_request_target so fork PRs have write permission to apply labels.
+  # Safe here because actions/labeler@v5 only inspects changed file paths via API
+  # and never checks out or executes untrusted fork code.
+  pull_request_target:
     types: [opened, synchronize, reopened]
 
 jobs:
