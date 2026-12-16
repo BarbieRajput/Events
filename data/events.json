@@ -2278,6 +2278,34 @@
     "lastUpdated": "2026-12-15"
   },
   {
+    "id": "drupalcon-orlando-2027",
+    "name": "DrupalCon Orlando 2027",
+    "description": "DrupalCon brings the Drupal open-source community together for sessions, training, and collaboration on the web.",
+    "placeholderDescription": false,
+    "type": "conference",
+    "startDate": "2027-03-22",
+    "endDate": "2027-03-25",
+    "location": {
+      "city": "Orlando",
+      "country": "United States",
+      "lat": 28.5383,
+      "lng": -81.3792
+    },
+    "online": false,
+    "hybrid": false,
+    "officialWebsite": "https://events.drupal.org/orlando2027",
+    "registrationLink": null,
+    "organizer": "Drupal Association",
+    "tags": [
+      "open-source",
+      "web"
+    ],
+    "cfp": {
+      "status": "tba"
+    },
+    "lastUpdated": "2026-12-16"
+  },
+  {
     "id": "fosdem-2027",
     "name": "FOSDEM 2027",
     "description": "A free, non-commercial conference for developers of free and open source software.",
