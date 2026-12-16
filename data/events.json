@@ -1,5 +1,33 @@
 [
   {
+    "id": "pycon-de-2027",
+    "name": "PyCon DE 2027",
+    "description": "A conference for the German Python community, with talks, tutorials, and open-source collaboration.",
+    "placeholderDescription": false,
+    "type": "conference",
+    "startDate": "2027-04-20",
+    "endDate": "2027-04-22",
+    "location": {
+      "city": "Heidelberg",
+      "country": "Germany",
+      "lat": 49.3988,
+      "lng": 8.6724
+    },
+    "online": false,
+    "hybrid": true,
+    "officialWebsite": "https://pycon.de/",
+    "registrationLink": "https://pretix.eu/pysv/pyconde-2027/",
+    "organizer": "Python Software Verband",
+    "tags": [
+      "open-source",
+      "python"
+    ],
+    "cfp": {
+      "status": "open"
+    },
+    "lastUpdated": "2026-12-16"
+  },
+  {
     "id": "lf-energy-summit-europe-2026",
     "name": "LF Energy Summit Europe",
     "description": "An in-person Linux Foundation open-source community event in Berlin.",
