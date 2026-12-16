@@ -2526,5 +2526,34 @@
       "status": "closed"
     },
     "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "pgconf-india-2027",
+    "name": "PGConf India 2027",
+    "description": "A community conference focused on PostgreSQL internals, operations, extensions, and open-source data systems.",
+    "placeholderDescription": false,
+    "type": "conference",
+    "startDate": "2027-03-02",
+    "endDate": "2027-03-05",
+    "location": {
+      "city": "Bengaluru",
+      "country": "India",
+      "lat": 12.9716,
+      "lng": 77.5946
+    },
+    "online": false,
+    "hybrid": false,
+    "officialWebsite": "https://pgconf.in/",
+    "registrationLink": null,
+    "organizer": "PGConf India",
+    "tags": [
+      "open-source",
+      "database",
+      "postgresql"
+    ],
+    "cfp": {
+      "status": "closed"
+    },
+    "lastUpdated": "2026-12-16"
   }
 ]
