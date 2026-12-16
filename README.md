@@ -27,6 +27,16 @@ To add an event:
 
 For detailed instructions on the data schema and how to submit a PR, please read our [Contributing Guide](CONTRIBUTING.md).
 
+## Community
+
+Questions, event suggestions or stuck on your first PR? Join our Discord:
+
+👉 **[Join the OSS Events Discord](https://discord.gg/n9vWvcSfzt)**
+
+- `#newcomers`: start here if you're new to open source
+- `#events`: suggest events, ask about `data/events.json` and share your PR links
+- `#announcements`: updates about the project and contribution programs
+
 ## Local Development
 
 The project is built using Next.js (App Router), Tailwind CSS, and react-globe.gl for the interactive 3D map.
