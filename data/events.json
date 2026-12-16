@@ -2278,6 +2278,34 @@
     "lastUpdated": "2026-12-15"
   },
   {
+    "id": "scale-24x-2027",
+    "name": "SCaLE 24x",
+    "description": "The Southern California Linux Expo is a community-run open source conference with sessions, workshops, and an expo.",
+    "placeholderDescription": false,
+    "type": "conference",
+    "startDate": "2027-04-01",
+    "endDate": "2027-04-04",
+    "location": {
+      "city": "Pasadena",
+      "country": "United States",
+      "lat": 34.1478,
+      "lng": -118.1445
+    },
+    "online": false,
+    "hybrid": false,
+    "officialWebsite": "https://www.socallinuxexpo.org/scale/24x",
+    "registrationLink": null,
+    "organizer": "LinuxFests",
+    "tags": [
+      "open-source",
+      "linux"
+    ],
+    "cfp": {
+      "status": "closed"
+    },
+    "lastUpdated": "2026-12-16"
+  },
+  {
     "id": "fosdem-2027",
     "name": "FOSDEM 2027",
     "description": "A free, non-commercial conference for developers of free and open source software.",
